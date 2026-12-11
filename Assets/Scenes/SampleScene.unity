@@ -532,7 +532,7 @@ GameObject:
   - component: {fileID: 577630429}
   - component: {fileID: 577630428}
   - component: {fileID: 577630427}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: WallBottom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -644,7 +644,7 @@ GameObject:
   - component: {fileID: 662601568}
   - component: {fileID: 662601567}
   - component: {fileID: 662601566}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -805,7 +805,7 @@ GameObject:
   - component: {fileID: 907281096}
   - component: {fileID: 907281095}
   - component: {fileID: 907281094}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall (Invisible)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -996,7 +996,7 @@ GameObject:
   - component: {fileID: 1081460984}
   - component: {fileID: 1081460983}
   - component: {fileID: 1081460982}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: WallTop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1108,7 +1108,7 @@ GameObject:
   - component: {fileID: 1235365112}
   - component: {fileID: 1235365111}
   - component: {fileID: 1235365110}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: WallLeft
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1217,7 +1217,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1246601098}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Walls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1258,7 +1258,7 @@ GameObject:
   - component: {fileID: 1255419733}
   - component: {fileID: 1255419732}
   - component: {fileID: 1255419736}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1370,6 +1370,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 126610cb72abb69418307dbec673f917, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
+  resetUI: {fileID: 8762217520864889434, guid: d2375d76401fdca428747f976c897d94, type: 3}
 --- !u!1 &1306311268
 GameObject:
   m_ObjectHideFlags: 0
@@ -1383,7 +1384,7 @@ GameObject:
   - component: {fileID: 1306311271}
   - component: {fileID: 1306311270}
   - component: {fileID: 1306311269}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Ball
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1670,7 +1671,7 @@ GameObject:
   - component: {fileID: 1874155360}
   - component: {fileID: 1874155359}
   - component: {fileID: 1874155358}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: WallRight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
